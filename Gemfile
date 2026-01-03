@@ -3,7 +3,7 @@ source "https://rubygems.org"
 ruby "> 2.3.0"
 
 group :development do
-  gem 'rake', '~> 10.0'
+  gem 'rake', '~> 12.3'
   # 3.8.5 throws errors on unfinished liquid tags in excerpts
   # Wait with upgrade until release https://github.com/jekyll/jekyll/pull/7382
   gem 'jekyll', '3.8.4'
@@ -25,5 +25,5 @@ group :jekyll_plugins do
   gem 'octopress-include-tag'
 end
 
-gem 'sinatra', '~> 1.4.2'
+gem 'sinatra', '~> 4.2.0'
 gem 'nokogiri'
